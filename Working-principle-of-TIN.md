@@ -1,4 +1,5 @@
 # In this section we will see how TIN works
+TIN is essentially not a complete and foolproof malware. You can use TIN to create ransomware or other stronger malwares but TIN is intentionally not moulded into a definite malware.
 
 ### TextInNotepad is primarily based of invader.py, a python script that does the following:
 1. Launches other processes/programs
