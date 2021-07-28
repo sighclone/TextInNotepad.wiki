@@ -1,0 +1,1 @@
+All files in this repository are protected by GNU GPLv3 License
