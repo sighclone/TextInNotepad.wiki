@@ -1,3 +1,9 @@
-Welcome to the TextInNotepad wiki!
+# Welcome to the TextInNotepad wiki!
 
-Click on `index` in the section to the right, to navigate around the wiki.
+In this wiki,
+1. Copyright and Licensing
+2. Recovery
+3. System Requirements
+4. Working principle of TIN
+
+Use the sidebar to your right to find these various sections
