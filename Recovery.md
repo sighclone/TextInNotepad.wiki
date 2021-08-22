@@ -1,8 +1,8 @@
 ## General Instructions
-For all recovery methods, you first need to long press the power button on the affected device until it shuts down. From here, you can proceed with a suitable recovery method. In case you are unable to see the AppData folder or any other folder as you are navigating, on Windows you can click the `View` button on the top left region and tick the `Hidden Items` option found in the `Show/Hide` Section of `View`. On lubuntu, you can press `alt`+`h` to do the same.
+For all recovery methods, you first need to long press the power button on the affected device until it shuts down. From here, you can proceed with a suitable recovery method. In case you are unable to see the AppData folder or any other folder as you are navigating, on Windows you can click the `View` button on the top left region and tick the `Hidden Items` option found in the `Show/Hide` Section of `View`. On lubuntu, you can press `ctrl`+`h` to do the same.
 
 ### Recovery when the affected user is not the administrator
-(You can follow similar steps from another non-admin user account that is not affected provided that you have administrator privilages [i.e, you know th e admin password])<br>
+(You can follow similar steps from another non-admin user account that is not affected provided that you have administrator privilages [i.e, you know the admin password])<br>
 Provide admin password whenever asked.
 1. Login as the administrator/non-admin not affected user
 2. Go to the affected user's startup folder (C:\Users\\[_username_]\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup)
