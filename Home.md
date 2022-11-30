@@ -6,4 +6,4 @@ In this wiki,
 3. System Requirements
 4. Working principle of TIN
 
-Use the sidebar to your right to find these various sections
+Use the sidebar on your right to find these various sections
