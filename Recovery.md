@@ -1,16 +1,16 @@
 ## General Instructions
-For all recovery methods, you first need to long press the power button on the affected device until it shuts down. From here, you can proceed with a suitable recovery method. In case you are unable to see the AppData folder or any other folder as you are navigating, on Windows you can click the `View` button on the top left region and tick the `Hidden Items` option found in the `Show/Hide` Section of `View`. On lubuntu, you can press `ctrl`+`h` to do the same.
+For all recovery methods, you first need to long press the power button on the affected device until it shuts down. From here, you can proceed with a suitable recovery method. In case you are unable to see the AppData folder or any other folder as you are navigating, on Windows you can click the `View` button on the top left region and tick the `Hidden Items` option found in the `Show/Hide` Section of `View`. On a linux system, you can press `ctrl`+`h` to do the same.
 
 ### Recovery when the affected user is not the administrator
 (You can follow similar steps from another non-admin user account that is not affected provided that you have administrator privilages [i.e, you know the admin password])<br>
 Provide admin password whenever asked.
-1. Login as the administrator/non-admin not affected user
+1. Login as the administrator/non-admin unaffected user
 2. Go to the affected user's startup folder (C:\Users\\[_username_]\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup)
 3. Click on `Microsoft Background Service` and delete it
 
 ### Recovery when the affected user is the only user of the computer
 1. Complete the steps provided [here](https://support.microsoft.com/en-us/windows/start-your-pc-in-safe-mode-in-windows-10-92c27cff-db89-8644-1ce4-b3e5e56fe234) to start your PC in safe mode.
-2. In safe mode, navigate to C:\Users\\[_username_]\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup and delete `Microsoft Background Service`
+2. In safe mode, navigate to C:\Users\[_username_]\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup and delete `Microsoft Background Service`
 3. Restart your PC and log in the usual way you always did
 
 ### Recovery if the above solutions don't work (Assured Recovery)
